@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-28T16:33:15Z",
+    "lastUpdated": "2026-11-29T16:39:48Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000063765",
@@ -377,8 +377,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161",
           "govVacancyId": "VAC2000064161",
-          "firstSeen": "2026-11-28",
-          "lastSeen": "2026-11-28"
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29"
         },
         {
           "id": "VAC2000064228",
@@ -391,8 +391,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228",
           "govVacancyId": "VAC2000064228",
-          "firstSeen": "2026-11-28",
-          "lastSeen": "2026-11-28"
+          "firstSeen": "2026-11-29",
+          "lastSeen": "2026-11-29"
         }
       ]
     },
