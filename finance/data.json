@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T16:39:48Z",
+    "lastUpdated": "2026-12-03T09:42:16Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055565",
@@ -545,74 +545,18 @@
       ],
       "programs": [
         {
-          "id": "VAC2000062654",
-          "name": "Accounting and Finance Degree Apprenticeship - Bristol",
-          "standard": "Level 6",
-          "location": "Bristol (BS1 5LF)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-01",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062654",
-          "govVacancyId": "VAC2000062654",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
-        },
-        {
-          "id": "VAC2000062635",
-          "name": "Accounting and Finance Degree Apprenticeship - West Yorkshire (Leeds and Halifax)",
-          "standard": "Level 6",
-          "location": "Leeds (LS1 4AP)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-01",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062635",
-          "govVacancyId": "VAC2000062635",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
-        },
-        {
-          "id": "VAC2000062682",
-          "name": "Consumer Financial Services Professional Apprentice - Birmingham",
-          "standard": "Level 6",
-          "location": "Birmingham (B1 2JB)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-01",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062682",
-          "govVacancyId": "VAC2000062682",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
-        },
-        {
-          "id": "VAC2000062683",
-          "name": "Consumer Financial Services Professional Apprentice - London",
-          "standard": "Level 6",
-          "location": "London (EC2V 7HN)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-01",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062683",
-          "govVacancyId": "VAC2000062683",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
-        },
-        {
           "id": "VAC2000062674",
           "name": "Consumer Financial Services Professional Apprentice - Leeds",
           "standard": "Level 6",
           "location": "Leeds (LS1 4AP)",
           "salary": null,
           "duration": "",
-          "status": "open",
+          "status": "closing_soon",
           "closingDate": "2026-12-15",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674",
           "govVacancyId": "VAC2000062674",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03"
         },
         {
           "id": "VAC2000062769",
@@ -621,12 +565,12 @@
           "location": "Manchester (M1 3HU)",
           "salary": null,
           "duration": "",
-          "status": "open",
+          "status": "closing_soon",
           "closingDate": "2026-12-15",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
           "govVacancyId": "VAC2000062769",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03"
         },
         {
           "id": "VAC2000062691",
@@ -639,8 +583,8 @@
           "closingDate": "2026-12-29",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691",
           "govVacancyId": "VAC2000062691",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03"
         },
         {
           "id": "VAC2000062685",
@@ -653,8 +597,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062685",
           "govVacancyId": "VAC2000062685",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03"
         },
         {
           "id": "VAC2000062758",
@@ -667,8 +611,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
           "govVacancyId": "VAC2000062758",
-          "firstSeen": "2026-11-29",
-          "lastSeen": "2026-11-29"
+          "firstSeen": "2026-12-03",
+          "lastSeen": "2026-12-03"
         }
       ]
     },
