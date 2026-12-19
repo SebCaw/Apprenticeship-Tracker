@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T16:45:16Z",
+    "lastUpdated": "2026-12-19T13:46:05Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000055565",
@@ -545,46 +545,32 @@
       ],
       "programs": [
         {
-          "id": "VAC2000062674",
-          "name": "Consumer Financial Services Professional Apprentice - Leeds",
-          "standard": "Level 6",
-          "location": "Leeds (LS1 4AP)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-15",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674",
-          "govVacancyId": "VAC2000062674",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
-        },
-        {
-          "id": "VAC2000062769",
-          "name": "Job Posting Title Digital &amp; Technology Solutions Degree Apprenticeship - Manchester",
-          "standard": "Level 6",
-          "location": "Manchester (M1 3HU)",
-          "salary": null,
-          "duration": "",
-          "status": "closing_soon",
-          "closingDate": "2026-12-15",
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
-          "govVacancyId": "VAC2000062769",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
-        },
-        {
           "id": "VAC2000062691",
           "name": "Consumer Financial Services Professional Apprentice - Bristol",
           "standard": "Level 6",
           "location": "Bristol (BS1 5LF)",
           "salary": null,
           "duration": "",
-          "status": "open",
+          "status": "closing_soon",
           "closingDate": "2026-12-29",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691",
           "govVacancyId": "VAC2000062691",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
+        },
+        {
+          "id": "VAC2000062758",
+          "name": "Job Posting Title Colleague User Experience (UX) Professional Degree Apprenticeship - Leeds",
+          "standard": "Level 6",
+          "location": "Leeds (LS1 4AP)",
+          "salary": null,
+          "duration": "",
+          "status": "open",
+          "closingDate": "2027-01-12",
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
+          "govVacancyId": "VAC2000062758",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
           "id": "VAC2000062685",
@@ -597,22 +583,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062685",
           "govVacancyId": "VAC2000062685",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
-        },
-        {
-          "id": "VAC2000062758",
-          "name": "Job Posting Title Colleague User Experience (UX) Professional Degree Apprenticeship - Leeds",
-          "standard": "Level 6",
-          "location": "Leeds (LS1 4AP)",
-          "salary": null,
-          "duration": "",
-          "status": "open",
-          "closingDate": null,
-          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
-          "govVacancyId": "VAC2000062758",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         }
       ]
     },

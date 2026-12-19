@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T16:45:16Z",
+    "lastUpdated": "2026-12-19T13:46:05Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000048729",
@@ -161,8 +161,8 @@
           "closingDate": "2026-12-20",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065348",
           "govVacancyId": "VAC2000065348",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
           "id": "VAC2000064222",
@@ -171,12 +171,12 @@
           "location": "South Croydon (CR2 0NY) and 2 other locations",
           "salary": null,
           "duration": "",
-          "status": "open",
+          "status": "closing_soon",
           "closingDate": "2027-01-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064222",
           "govVacancyId": "VAC2000064222",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
           "id": "VAC2000064222",
@@ -185,12 +185,12 @@
           "location": "22 Dulwich Wood Park (SE19 1HL) and 2 other locations",
           "salary": null,
           "duration": "",
-          "status": "open",
+          "status": "closing_soon",
           "closingDate": "2027-01-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064222",
           "govVacancyId": "VAC2000064222",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
           "id": "VAC2000064222",
@@ -199,12 +199,12 @@
           "location": "London (SE21 7HW) and 2 other locations",
           "salary": null,
           "duration": "",
-          "status": "open",
+          "status": "closing_soon",
           "closingDate": "2027-01-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064222",
           "govVacancyId": "VAC2000064222",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         }
       ]
     },
@@ -354,8 +354,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061779",
           "govVacancyId": "VAC2000061779",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
           "id": "VAC2000061779",
@@ -368,8 +368,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061779",
           "govVacancyId": "VAC2000061779",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
           "id": "VAC2000059710",
@@ -382,8 +382,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059710",
           "govVacancyId": "VAC2000059710",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         }
       ]
     },

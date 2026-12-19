@@ -1,15 +1,49 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T16:45:16Z",
+    "lastUpdated": "2026-12-19T13:46:05Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000063765",
       "VAC2000064161",
-      "VAC2000064228"
+      "VAC2000064228",
+      "VAC2000063983",
+      "VAC2000063974",
+      "VAC2000068367",
+      "VAC2000068834"
     ],
-    "newSinceLastScrape": []
+    "newSinceLastScrape": [
+      "VAC2000063983",
+      "VAC2000063974",
+      "VAC2000068367",
+      "VAC2000068834"
+    ]
   },
-  "interestListings": [],
+  "interestListings": [
+    {
+      "id": "VAC2000068367",
+      "company": "AMAZON UK SERVICES LTD.",
+      "title": "Sales Apprentice (42-month Fixed Term Contract)",
+      "standard": "Level 6",
+      "location": "London (EC2A 3NG)",
+      "salary": null,
+      "category": "Sales",
+      "closingDate": null,
+      "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068367",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "VAC2000068834",
+      "company": "ROLLS-ROYCE PLC",
+      "title": "Nuclear Submarines Business Management Degree Apprenticeship - Raynesway, UK",
+      "standard": "Level 6",
+      "location": "Derby (DE24 9BD)",
+      "salary": null,
+      "category": "Business",
+      "closingDate": null,
+      "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068834",
+      "firstSeen": "2026-12-19"
+    }
+  ],
   "companies": [
     {
       "id": "microsoft",
@@ -202,32 +236,88 @@
       ],
       "programs": [
         {
-          "id": "amazon_business",
-          "name": "Business & Operations Management",
+          "id": "VAC2000063983",
+          "name": "Future Operations Leader - Degree Apprenticeship East (37-month fixed term contract)",
           "standard": "Level 6",
-          "location": "London / Multiple UK",
-          "salary": "~£27,000",
-          "duration": "3 years",
-          "status": "not_open",
+          "location": "Basildon (SS14 9AA) and 3 other locations",
+          "salary": null,
+          "duration": "",
+          "status": "open",
           "closingDate": null,
-          "applyUrl": null,
-          "govVacancyId": null,
-          "firstSeen": null,
-          "lastSeen": null
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
+          "govVacancyId": "VAC2000063983",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
-          "id": "amazon_account",
-          "name": "Account Management (AWS)",
+          "id": "VAC2000063983",
+          "name": "Future Operations Leader - Degree Apprenticeship East (37-month fixed term contract)",
           "standard": "Level 6",
-          "location": "London",
-          "salary": "~£27,000",
-          "duration": "3 years",
-          "status": "not_open",
+          "location": "Peterborough (PE7 3AG) and 3 other locations",
+          "salary": null,
+          "duration": "",
+          "status": "open",
           "closingDate": null,
-          "applyUrl": null,
-          "govVacancyId": null,
-          "firstSeen": null,
-          "lastSeen": null
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
+          "govVacancyId": "VAC2000063983",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
+        },
+        {
+          "id": "VAC2000063983",
+          "name": "Future Operations Leader - Degree Apprenticeship East (37-month fixed term contract)",
+          "standard": "Level 6",
+          "location": "LTN4, Prologis Park, Dunstable, Central Bedfordshire (LU5 4FE) and 3 other locations",
+          "salary": null,
+          "duration": "",
+          "status": "open",
+          "closingDate": null,
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
+          "govVacancyId": "VAC2000063983",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
+        },
+        {
+          "id": "VAC2000063983",
+          "name": "Future Operations Leader - Degree Apprenticeship East (37-month fixed term contract)",
+          "standard": "Level 6",
+          "location": "Peterborough (PE2 9FT) and 3 other locations",
+          "salary": null,
+          "duration": "",
+          "status": "open",
+          "closingDate": null,
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
+          "govVacancyId": "VAC2000063983",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
+        },
+        {
+          "id": "VAC2000063974",
+          "name": "Future Operations Leader - Degree Apprenticeship East Midlands (37-month fixed term contract)",
+          "standard": "Level 6",
+          "location": "Sutton-in-Ashield (NG17 5LD) and 6 other locations",
+          "salary": null,
+          "duration": "",
+          "status": "open",
+          "closingDate": null,
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
+          "govVacancyId": "VAC2000063974",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
+        },
+        {
+          "id": "VAC2000063974",
+          "name": "Future Operations Leader - Degree Apprenticeship East Midlands (37-month fixed term contract)",
+          "standard": "Level 6",
+          "location": "Amazon EMA1, Derby (DE74 2BB) and 6 other locations",
+          "salary": null,
+          "duration": "",
+          "status": "open",
+          "closingDate": null,
+          "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
+          "govVacancyId": "VAC2000063974",
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         }
       ]
     },
@@ -377,8 +467,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161",
           "govVacancyId": "VAC2000064161",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         },
         {
           "id": "VAC2000064228",
@@ -391,8 +481,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228",
           "govVacancyId": "VAC2000064228",
-          "firstSeen": "2026-12-06",
-          "lastSeen": "2026-12-06"
+          "firstSeen": "2026-12-19",
+          "lastSeen": "2026-12-19"
         }
       ]
     },
