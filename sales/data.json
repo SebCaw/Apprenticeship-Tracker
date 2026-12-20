@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-19T13:46:05Z",
+    "lastUpdated": "2026-12-20T13:59:54Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000063765",
@@ -11,12 +11,7 @@
       "VAC2000068367",
       "VAC2000068834"
     ],
-    "newSinceLastScrape": [
-      "VAC2000063983",
-      "VAC2000063974",
-      "VAC2000068367",
-      "VAC2000068834"
-    ]
+    "newSinceLastScrape": []
   },
   "interestListings": [
     {
@@ -29,7 +24,7 @@
       "category": "Sales",
       "closingDate": null,
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068367",
-      "firstSeen": "2026-12-19"
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "VAC2000068834",
@@ -41,7 +36,7 @@
       "category": "Business",
       "closingDate": null,
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068834",
-      "firstSeen": "2026-12-19"
+      "firstSeen": "2026-12-20"
     }
   ],
   "companies": [
@@ -246,8 +241,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         },
         {
           "id": "VAC2000063983",
@@ -260,8 +255,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         },
         {
           "id": "VAC2000063983",
@@ -274,8 +269,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         },
         {
           "id": "VAC2000063983",
@@ -288,8 +283,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         },
         {
           "id": "VAC2000063974",
@@ -302,8 +297,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
           "govVacancyId": "VAC2000063974",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         },
         {
           "id": "VAC2000063974",
@@ -316,8 +311,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
           "govVacancyId": "VAC2000063974",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         }
       ]
     },
@@ -467,8 +462,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161",
           "govVacancyId": "VAC2000064161",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         },
         {
           "id": "VAC2000064228",
@@ -481,8 +476,8 @@
           "closingDate": null,
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228",
           "govVacancyId": "VAC2000064228",
-          "firstSeen": "2026-12-19",
-          "lastSeen": "2026-12-19"
+          "firstSeen": "2026-12-20",
+          "lastSeen": "2026-12-20"
         }
       ]
     },
