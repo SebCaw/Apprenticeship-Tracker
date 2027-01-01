@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T16:09:11Z",
+    "lastUpdated": "2027-01-01T16:17:28Z",
     "version": 4,
     "seenVacancyIds": [
       "VAC2000063765",
@@ -15,18 +15,6 @@
   },
   "interestListings": [
     {
-      "id": "VAC2000068367",
-      "company": "AMAZON UK SERVICES LTD.",
-      "title": "Sales Apprentice (42-month Fixed Term Contract)",
-      "standard": "Level 6",
-      "location": "London (EC2A 3NG)",
-      "salary": null,
-      "category": "Sales",
-      "closingDate": null,
-      "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068367",
-      "firstSeen": "2026-12-29"
-    },
-    {
       "id": "VAC2000068834",
       "company": "ROLLS-ROYCE PLC",
       "title": "Nuclear Submarines Business Management Degree Apprenticeship - Raynesway, UK",
@@ -36,7 +24,7 @@
       "category": "Business",
       "closingDate": null,
       "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068834",
-      "firstSeen": "2026-12-29"
+      "firstSeen": "2027-01-01"
     }
   ],
   "companies": [
@@ -238,11 +226,11 @@
           "salary": null,
           "duration": "",
           "status": "open",
-          "closingDate": null,
+          "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         },
         {
           "id": "VAC2000063983",
@@ -252,11 +240,11 @@
           "salary": null,
           "duration": "",
           "status": "open",
-          "closingDate": null,
+          "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         },
         {
           "id": "VAC2000063983",
@@ -266,11 +254,11 @@
           "salary": null,
           "duration": "",
           "status": "open",
-          "closingDate": null,
+          "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         },
         {
           "id": "VAC2000063983",
@@ -280,11 +268,11 @@
           "salary": null,
           "duration": "",
           "status": "open",
-          "closingDate": null,
+          "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063983",
           "govVacancyId": "VAC2000063983",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         },
         {
           "id": "VAC2000063974",
@@ -294,11 +282,11 @@
           "salary": null,
           "duration": "",
           "status": "open",
-          "closingDate": null,
+          "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
           "govVacancyId": "VAC2000063974",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         },
         {
           "id": "VAC2000063974",
@@ -308,11 +296,11 @@
           "salary": null,
           "duration": "",
           "status": "open",
-          "closingDate": null,
+          "closingDate": "2027-02-01",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063974",
           "govVacancyId": "VAC2000063974",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         }
       ]
     },
@@ -462,8 +450,8 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064161",
           "govVacancyId": "VAC2000064161",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         },
         {
           "id": "VAC2000064228",
@@ -476,8 +464,8 @@
           "closingDate": "2027-01-24",
           "applyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064228",
           "govVacancyId": "VAC2000064228",
-          "firstSeen": "2026-12-29",
-          "lastSeen": "2026-12-29"
+          "firstSeen": "2027-01-01",
+          "lastSeen": "2027-01-01"
         }
       ]
     },
